@@ -1,0 +1,6 @@
+{
+  "name": "تراز",
+  "description": "مدیریت مالی شخصی و حسابداری دوبل با تقویم شمسی، بودجه‌بندی، تراکنش‌های دوره‌ای و تحلیل هزینه و درآمد",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
